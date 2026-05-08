@@ -1,0 +1,15 @@
+# Migrations
+**/migrations/
+!**/migrations/__init__.py
+
+
+# Virtual Environments
+project_env/
+.venv
+
+# Python
+__pycache__/
+
+# Django
+.env
+.env.*
